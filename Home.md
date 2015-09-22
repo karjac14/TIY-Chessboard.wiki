@@ -26,4 +26,4 @@ Assumes this is a game between a human player versus computer
 
 // Both team will take turns. Each piece can be clicked if it allowed to move and the destination block will be in accordance to rules of chess.
 
-// Each piece can capture an opponent's piece by clicking the opposing piece to the targeted piece. The target piece will be ejected put of the board. 
+// Each piece can capture an opponent's piece by clicking the opposing piece to the targeted piece. The target piece will be ejected out of the board. 
